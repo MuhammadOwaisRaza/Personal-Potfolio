@@ -15,7 +15,7 @@ function Header() {
           transition={{ duration: 0.6 }}
         >
           <Link to="/" className="text-2xl font-display font-bold tracking-tighter hover:opacity-70 transition-opacity">
-            OWAIS RAZA
+            MUHAMMAD OWAIS RAZA
           </Link>
         </motion.div>
         
